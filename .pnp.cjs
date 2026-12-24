@@ -33,7 +33,7 @@ const RAW_RUNTIME_STATE =
           ["@swc/jest", "virtual:5e4e9afa06d484f20696d87ff835c290754cb92213a15fa7db1dc090c87c87eb2e5155f07ec13dda6984aaa1c0324b50497c1428ff9646c2ce899fdce782d874#npm:0.2.39"],\
           ["@types/jest", "npm:30.0.0"],\
           ["@types/node", "npm:20.19.43"],\
-          ["axios", "npm:1.20.0"],\
+          ["axios", "npm:1.22.0"],\
           ["commander", "npm:11.1.0"],\
           ["eslint", "virtual:5e4e9afa06d484f20696d87ff835c290754cb92213a15fa7db1dc090c87c87eb2e5155f07ec13dda6984aaa1c0324b50497c1428ff9646c2ce899fdce782d874#npm:10.10.0"],\
           ["globals", "npm:16.5.0"],\
@@ -2856,14 +2856,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["axios", [\
-      ["npm:1.20.0", {\
-        "packageLocation": "./.yarn/cache/axios-npm-1.20.0-0de8ee0ccf-976088acf5.zip/node_modules/axios/",\
+      ["npm:1.22.0", {\
+        "packageLocation": "./.yarn/cache/axios-npm-1.22.0-f35a38803f-6005369fc7.zip/node_modules/axios/",\
         "packageDependencies": [\
-          ["axios", "npm:1.20.0"],\
-          ["follow-redirects", "virtual:0de8ee0ccf1cc6d6d0ba568f07319c0f67fa0587ed0ac4847469c623cd8d5cd1beffd54aecdb94df90e216359637d89e7519a1d553a93edace44300538549c89#npm:1.16.3"],\
+          ["axios", "npm:1.22.0"],\
+          ["follow-redirects", "virtual:f35a38803f2bbc6e96ede6728ba48c5a7f4cf6c5e5f86c5adb6eb9cc7deb6992fc706e7182bdb35b156788c333768ec92fae29439cad66a0e346bb1dd1a462e0#npm:1.16.3"],\
           ["form-data", "npm:4.0.6"],\
-          ["https-proxy-agent", "npm:5.0.1"],\
-          ["proxy-from-env", "npm:2.1.0"]\
+          ["https-proxy-agent", "npm:5.0.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -3900,10 +3899,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:0de8ee0ccf1cc6d6d0ba568f07319c0f67fa0587ed0ac4847469c623cd8d5cd1beffd54aecdb94df90e216359637d89e7519a1d553a93edace44300538549c89#npm:1.16.3", {\
-        "packageLocation": "./.yarn/__virtual__/follow-redirects-virtual-9badd03a0c/0/cache/follow-redirects-npm-1.16.3-4551c9ce14-0ad440d1d9.zip/node_modules/follow-redirects/",\
+      ["virtual:f35a38803f2bbc6e96ede6728ba48c5a7f4cf6c5e5f86c5adb6eb9cc7deb6992fc706e7182bdb35b156788c333768ec92fae29439cad66a0e346bb1dd1a462e0#npm:1.16.3", {\
+        "packageLocation": "./.yarn/__virtual__/follow-redirects-virtual-f05ff61da7/0/cache/follow-redirects-npm-1.16.3-4551c9ce14-0ad440d1d9.zip/node_modules/follow-redirects/",\
         "packageDependencies": [\
-          ["follow-redirects", "virtual:0de8ee0ccf1cc6d6d0ba568f07319c0f67fa0587ed0ac4847469c623cd8d5cd1beffd54aecdb94df90e216359637d89e7519a1d553a93edace44300538549c89#npm:1.16.3"],\
+          ["follow-redirects", "virtual:f35a38803f2bbc6e96ede6728ba48c5a7f4cf6c5e5f86c5adb6eb9cc7deb6992fc706e7182bdb35b156788c333768ec92fae29439cad66a0e346bb1dd1a462e0#npm:1.16.3"],\
           ["@types/debug", null],\
           ["debug", null]\
         ],\
@@ -6038,15 +6037,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["proxy-from-env", [\
-      ["npm:2.1.0", {\
-        "packageLocation": "./.yarn/cache/proxy-from-env-npm-2.1.0-ce678f045b-ed01729fd4.zip/node_modules/proxy-from-env/",\
-        "packageDependencies": [\
-          ["proxy-from-env", "npm:2.1.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["punycode", [\
       ["npm:2.3.1", {\
         "packageLocation": "./.yarn/cache/punycode-npm-2.3.1-97543c420d-14f76a8206.zip/node_modules/punycode/",\
@@ -6650,7 +6640,7 @@ const RAW_RUNTIME_STATE =
           ["@swc/jest", "virtual:5e4e9afa06d484f20696d87ff835c290754cb92213a15fa7db1dc090c87c87eb2e5155f07ec13dda6984aaa1c0324b50497c1428ff9646c2ce899fdce782d874#npm:0.2.39"],\
           ["@types/jest", "npm:30.0.0"],\
           ["@types/node", "npm:20.19.43"],\
-          ["axios", "npm:1.20.0"],\
+          ["axios", "npm:1.22.0"],\
           ["commander", "npm:11.1.0"],\
           ["eslint", "virtual:5e4e9afa06d484f20696d87ff835c290754cb92213a15fa7db1dc090c87c87eb2e5155f07ec13dda6984aaa1c0324b50497c1428ff9646c2ce899fdce782d874#npm:10.10.0"],\
           ["globals", "npm:16.5.0"],\
